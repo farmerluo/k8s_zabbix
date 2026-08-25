@@ -1,3 +1,5 @@
+
+
 # k8s_zabbix说明
 k8s_zabbix实现了使用zabbix监控kubernetes的ingress,hpa,pod状态等功能。
 
@@ -6,6 +8,8 @@ Template Check K8S Cluster Status.xml：zabbix模板，可通过此文件导入�
 check_k8s_status.py：kubernetes的监控脚本
 
 userparameter_k8s.conf：zabbix agent端的配置文件，需要注意脚本的路径
+
+check_k8s_status.py运行前需在zabbix agent主机安装依赖：pip install elasticsearch kubernetes elasticsearch_dsl diskcache urllib3 argparse -i https://mirrors.aliyun.com/pypi/simple
 
 ## check_k8s_status.py说明
 
